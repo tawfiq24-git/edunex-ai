@@ -1,0 +1,8 @@
+{
+  "name": "CareerPilot AI",
+  "description": "AI-Powered Education & Career Intelligence Platform featuring Admission Assistant, Smart Student Management, Performance Prediction, Resume Analyzer, Career Recommendation Engine, Personalized Learning Path Generator, and AI Interview Preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
